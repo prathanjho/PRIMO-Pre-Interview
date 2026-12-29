@@ -28,26 +28,15 @@ Implements `merge(collection_1, collection_2, collection_3): number[]` to merge 
 git clone [https://github.com/](https://github.com/)<your-username>/<your-repo>.git
 cd <your-repo>
 npm install
+
 Execute Code
-Bash
-
-
 npm start
+
 Or build and run separately:
-
-Bash
-
-
 npm run build
 node dist/index.js
 Run Unit Tests
-Bash
-
-
 npm test
-With coverage report:
 
-Bash
-
-
+Test with coverage report:
 npm run test:coverage
