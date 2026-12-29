@@ -1,0 +1,19 @@
+{
+  "name": "ts-merge-sorted-arrays",
+  "version": "1.0.0",
+  "description": "Merge two ascending and one descending sorted arrays into a single ascending array without using sort().",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/index.js",
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.0.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.6.0"
+  }
+}
